@@ -1,97 +1,150 @@
-<h1 align="center">Hi, I'm Riya Basheer 👋</h1>
-
-<h3 align="center">
-Cybersecurity Enthusiast | Aspiring SOC Analyst | CTF Competitor
-</h3>
-
----
-
-## 👩‍💻 About Me
-
-I am a B.Tech Computer Science and Engineering (Cyber Security) student at Royal College of Engineering and Technology.
-
-Passionate about identifying security threats, understanding vulnerabilities, and protecting digital systems through ethical cybersecurity practices.
-
-- 🎓 Cybersecurity Engineering Student
-- 🛡️ Aspiring SOC Analyst
-- 🚩 CTF Competitor
-- 🔍 Interested in Digital Forensics and Incident Response
-- 🌱 Continuously developing practical cybersecurity skills
-- 📍 Kerala, India
-
----
-
-## 🛡️ Areas of Interest
-
-- Security Operations Center (SOC)
-- Threat Detection and Analysis
-- Ethical Hacking
-- Digital Forensics
-- Incident Response
-- Network Security
-- Web Application Penetration Testing
-- Capture the Flag (CTF)
-
----
-
-## ⚙️ Technical Skills & Learning
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-00599C?style=for-the-badge)
-![SIEM](https://img.shields.io/badge/SIEM-6A0DAD?style=for-the-badge)
-![IDS](https://img.shields.io/badge/IDS-B22222?style=for-the-badge)
-
----
-
-## 💼 Internship Experience
-
-### Kerala Police
-**Cyber Cell & Cyber Crime Police Station, District Police Malappuram**
-
-June 2026 – July 2026
-
-### Offenso Hackers Academy
-**Cybersecurity Intern**
-
-June 2025
-
-- Cybersecurity Fundamentals
-- Network Security
-- Web Application Penetration Testing
-
----
-
-## 🏆 Certifications & Training
-
-| Course / Certificate | Issuer |
-|---|---|
-| Cybersecurity Professional Certificate | Google |
-| Hands-on Introduction to Linux Commands and Shell Scripting | IBM |
-| Cybersecurity Analyst Job Simulation | Tata – Forage |
-| A Practical Introduction to Cloud Computing | EC-Council |
-
----
-
-## 📊 GitHub Statistics
+<!-- HEADER -->
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=riya-basheer&show_icons=true&theme=tokyonight" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:0891B2&height=220&section=header&text=Riya%20Basheer&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Cybersecurity%20Enthusiast%20%7C%20Aspiring%20SOC%20Analyst&descSize=15&descAlignY=55"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=435&lines=Detect.+Investigate.+Defend.;Aspiring+SOC+Analyst;Cybersecurity+Enthusiast;CTF+Competitor"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/riyabasheer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/riya-basheer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 01 / About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riyabasheer)
+I am a B.Tech Computer Science and Engineering (Cyber Security) student at Royal College of Engineering and Technology, Kerala, India.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riya-basheer)
+Passionate about understanding security threats, identifying vulnerabilities and protecting digital systems through ethical cybersecurity practices.
+
+My goal is to build a career in defensive security, combining analytical thinking, technical knowledge and continuous hands-on learning.
+
+---
+
+## 02 / Security Focus
+
+| Defensive Security | Offensive Security |
+| :--- | :--- |
+| Security Operations (SOC) | Ethical Hacking |
+| Threat Detection & Analysis | Vulnerability Assessment |
+| Digital Forensics | Web Application Pentesting |
+| Incident Response | CTF Challenges |
+| Network Security | Security Testing |
+
+---
+
+## 03 / Technical Arsenal
+
+### Operating Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,linux&theme=dark"/>
+</p>
+
+### Programming & Scripting
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,mysql&theme=dark"/>
+</p>
+
+### Security Technologies & Learning Areas
+
+![SIEM](https://img.shields.io/badge/SIEM-0B1426?style=for-the-badge)
+![IDS](https://img.shields.io/badge/IDS-0B1426?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-0B1426?style=for-the-badge)
+![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-0B1426?style=for-the-badge)
+![Incident Response](https://img.shields.io/badge/Incident_Response-0B1426?style=for-the-badge)
+![Cloud Computing](https://img.shields.io/badge/Cloud_Fundamentals-0B1426?style=for-the-badge)
+
+---
+
+## 04 / Professional Experience
+
+### Kerala Police
+
+**Intern — Cyber Cell & Cyber Crime Police Station**
+
+District Police, Malappuram, Kerala
+
+`June 2026 — July 2026`
+
+Successfully completed an internship at the Cyber Cell and Cyber Crime Police Station, District Police Malappuram.
+
+### Offenso Hackers Academy
+
+**Cybersecurity Intern**
+
+`June 2025`
+
+Completed introductory practical training in:
+
+- Cybersecurity Fundamentals
+- Computer Networking
+- Web Application Penetration Testing
+
+---
+
+## 05 / Credentials & Professional Training
+
+| Issuer | Credential |
+| :--- | :--- |
+| **Google** | Cybersecurity Professional Certificate |
+| **IBM** | Hands-on Introduction to Linux Commands and Shell Scripting |
+| **Tata — Forage** | Cybersecurity Analyst Job Simulation |
+| **EC-Council** | A Practical Introduction to Cloud Computing |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM-054ADA?style=for-the-badge&logo=ibm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TATA-005AAB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/EC--Council-B71C1C?style=for-the-badge"/>
+</p>
+
+---
+
+## 06 / Current Focus
+
+```yaml
+career_goal: SOC Analyst
+
+learning:
+  - Security monitoring and log analysis
+  - Threat detection and investigation
+  - Digital forensics
+  - Cybersecurity automation
+  - Capture the Flag challenges
+
+mindset: Continuous learning and ethical security
+```
+
+---
+
+## 07 / Let's Connect
+
+Interested in connecting with cybersecurity professionals, security researchers and fellow learners.
+
+Open to learning opportunities, collaboration and cybersecurity internships.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/riyabasheer">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-<i>Breaking barriers, ethically. Securing tomorrow, today.</i>
+  <i>Breaking barriers, ethically. Securing tomorrow, today.</i>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:0891B2&height=100&section=footer"/>
 </p>
